@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.dabba {
+    border: none;
+    height: 500px;
+    width: 100%;
+    margin-top: 160px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.abox1 {
+    border: none;
+    height: 500px;
+    width: 50%;
+    backdrop-filter: blur(8px);
+    background-color: rgba(209, 208, 208, 0.019);
+    box-shadow: 1px 1px 10px gray;
+    overflow-y: auto;
+}
+
+.ahead1 {
+    background-color: #282828;
+    font-family: "Michroma", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: rgb(227, 195, 8);
+    top: 0;
+    padding-left: 15px;
+    position: sticky;
+}
+
+.apara1 {
+    margin-top: 20px;
+    font-size: 25px;
+    font-style: italic;
+    text-align: center;
+    text-indent: 90px;
+    color: white;
+
+}
+
+.abox2 {
+    border: none;
+    height: 500px;
+    width: 40%;
+    background: url(/images/rename.png) no-repeat center center/cover;
+    backdrop-filter: blur(8px);
+    background-color: rgba(209, 208, 208, 0.019);
+    box-shadow: 1px 1px 10px gray;
+    border-radius: 20px;
+}
+
+.finish {
+    border: solid 1px;
+    margin: auto;
+    height: 11vh;
+    width: 80%;
+    backdrop-filter: blur(18px);
+    background-color: rgba(209, 208, 208, 0.019);
+    box-shadow: 1px 1px 15px rgb(134, 128, 128);
+    border-radius: 20px;
+    margin-top: 80px;
+}
+
+.afinish {
+    text-align: center;
+    color: white;
+    font-style: oblique;
+    font-size: 19px;
+    padding: 2vh 10px;
+    font-weight: 900;
+}
+
+@media screen and (max-width:456px) {
+    .dabba {
+        display: block;
+        height: 600px;
+        margin-top: 80px;
+    }
+
+    .ahead1 {
+        font-size: 20px;
+    }
+
+    .abox1 {
+        height: 300px;
+        width: 80%;
+        margin: auto;
+    }
+
+    .apara1 {
+        font-size: 15px;
+        text-align:justify;
+        text-indent: 50px;
+    }
+
+    .abox2 {
+        height: 300px;
+        width: 80%;
+        margin: 20px auto;
+    }
+
+    .finish {
+        margin: 5vh auto;
+    }
+
+    .afinish {
+        font-size: 12px;
+    }
+
+}

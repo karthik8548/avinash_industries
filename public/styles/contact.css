@@ -1,0 +1,216 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.ccontainer1 {
+    border: solid 1px white;
+    border-bottom: solid 1px transparent;
+    height: 20vh;
+    width: 100%;
+    margin: auto;
+    margin-top: 8%;
+    backdrop-filter: blur(18px);
+    background-color: rgba(209, 208, 208, 0.019);
+    box-shadow: 1px 1px 10px gray;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.chead {
+    font-size: 65px;
+    color: white;
+    font-family: "Michroma", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.ccontainer2 {
+    border: solid 1px white;
+    border-top: solid 1px transparent;
+    width: 100%;
+    background-color: rgba(209, 208, 208, 0.019);
+    backdrop-filter: blur(18px);
+    box-shadow: 1px 1px 10px gray;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.ccontainer2 iframe {
+    border: none;
+    height: 480px;
+    width: 450px;
+    backdrop-filter: blur(18px);
+    background-color: rgba(209, 208, 208, 0.019);
+    box-shadow: 1px 1px 10px gray;
+    border-radius: 30px;
+}
+
+.ccontainer2 .cbox2 {
+    border: solid 1px white;
+    width: 30%;
+    backdrop-filter: blur(18px);
+    background-color: rgba(209, 208, 208, 0.019);
+    box-shadow: 1px 1px 10px gray;
+    border-radius: 30px;
+    margin: 1vh 0;
+}
+
+.ccontainer2 .cbox3 {
+    border: solid 1px white;
+    width: 30%;
+    backdrop-filter: blur(18px);
+    background-color: rgba(209, 208, 208, 0.019);
+    box-shadow: 1px 1px 10px gray;
+    border-radius: 30px;
+}
+
+.cmeet {
+    text-align: center;
+    color: white;
+    margin-top: 10px;
+}
+
+.bxr2 {
+    font-size: 30px;
+    margin-top: 7px;
+}
+
+.cbox2 .ca {
+    display: block;
+    color: white;
+    width: 490px;
+    margin-right: 50px;
+
+}
+
+.cname {
+    border: none;
+    outline: none;
+    display: block;
+    margin: 20px auto;
+    height: 50px;
+    width: 400px;
+    border-radius: 10px;
+    text-indent: 10px;
+    font-size: 18px;
+}
+
+.cdesc {
+    border: none;
+    outline: none;
+    display: block;
+    margin: auto;
+    padding-top: 5px;
+    height: 150px;
+    width: 400px;
+    border-radius: 10px;
+    text-indent: 10px;
+    font-size: 18px;
+}
+
+.csubmit {
+    height: 40px;
+    width: 100px;
+    margin: 15px auto;
+    display: block;
+    font-size: 18px;
+    transition: all 0.9s;
+}
+
+.csubmit:hover {
+    background-color: blue;
+    color: white;
+    cursor: pointer;
+    transform: scale(1.050);
+    transition: all 0.9s;
+    border-radius: 10px;
+}
+
+.csubmit:active {
+    background-color: greenyellow;
+    color: black;
+    transition: all 0.2s;
+}
+
+@media screen and (max-width:456px) {
+    .ccontainer1 {
+        height: 10vh;
+        width: 80%;
+        margin: auto;
+        margin-top: 100px;
+    }
+
+    .chead {
+        font-size: 35px;
+        padding: 3vh 0;
+    }
+
+    .ccontainer2 {
+
+        width: 80%;
+        margin: auto;
+        display: block;
+    }
+
+    .ccontainer2 iframe {
+        height: 200px;
+        width: 300px;
+        margin: 10px 30px;
+    }
+
+    .cmeet {
+        font-size: 20px;
+    }
+
+    .cbox2 .ca {
+        width: 100%;
+        height: 4px;
+        padding: 1vh 1vw;
+        font-size: 16px;
+    }
+
+    .bxr2 {
+        font-size: 20px;
+    }
+
+    .ccontainer2 .cbox2 {
+        
+        width: 300px;
+        margin: 20px auto;
+    }
+
+    .ccontainer2 .cbox3 {
+
+        width: 300px;
+        margin: 2vh auto;
+    }
+
+    .cname {
+        height: 50px;
+        width: 250px;
+        font-size: 18px;
+    }
+
+    .cdesc {
+        height: 120px;
+        width: 250px;
+        font-size: 18px;
+    }
+
+    .csubmit {
+        height: 40px;
+        width: 80px;
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+}
